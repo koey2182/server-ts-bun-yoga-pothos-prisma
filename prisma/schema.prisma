@@ -5,10 +5,12 @@
 
 generator client {
   provider = "prisma-client"
+  output   = "../src/generated/prisma"
 }
 
 generator pothos {
   provider = "prisma-pothos-types"
+  output   = "../src/generated/pothos-prisma-types.ts"
 }
 
 datasource db {
