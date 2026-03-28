@@ -1,0 +1,22 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Get a free hosted Postgres database in seconds: `npx create-db`
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model TodoList {
+  id          String   @id @db.VarChar(32)
+  name        String   @db.VarChar(1000)
+  createdAt   DateTime @map("created_at") @db.Timestamptz(0)
+  isComplated Boolean  @map("is_complated")
+
+  @@map("todo_lists")
+}
