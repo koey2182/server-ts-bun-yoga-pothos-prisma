@@ -1,0 +1,19 @@
+{
+  "endOfLine": "lf",
+  "printWidth": 80,
+  "tabWidth": 2,
+  "useTabs": false,
+  "trailingComma": "all",
+  "bracketSpacing": true,
+  "overrides": [
+    {
+      "files": "*.{ts,tsx",
+      "options": {
+        "semi": true,
+        "singleQuote": false,
+        "quoteProps": "as-needed",
+        "arrowParens": "always"
+      }
+    }
+  ]
+}

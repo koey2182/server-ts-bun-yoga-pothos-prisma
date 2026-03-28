@@ -1,12 +1,5 @@
 import { builder } from "../builder";
 
-builder.queryType({
-    fields: t => (
-        {
-            hello: t.string({ resolve: () => "hello, world!" })
-        })
-})
-
 builder.prismaObject("TodoList", {
     fields: t => ({
         id: t.exposeID("id"),
