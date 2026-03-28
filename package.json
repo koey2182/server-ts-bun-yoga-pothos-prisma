@@ -3,11 +3,24 @@
   "module": "index.ts",
   "type": "module",
   "private": true,
-  "scripts": {"start": "bun run index.ts"},
+  "scripts": {
+    "start": "bun run index.ts"
+  },
   "devDependencies": {
-    "@types/bun": "latest"
+    "@types/bun": "latest",
+    "@types/pg": "^8.20.0",
+    "prisma": "^7.5.0"
   },
   "peerDependencies": {
     "typescript": "^5"
+  },
+  "dependencies": {
+    "@pothos/core": "^4.12.0",
+    "@pothos/plugin-prisma": "^4.14.2",
+    "@prisma/adapter-pg": "^7.5.0",
+    "@prisma/client": "^7.5.0",
+    "graphql": "^16.13.2",
+    "graphql-yoga": "^5.18.1",
+    "pg": "^8.20.0"
   }
 }
